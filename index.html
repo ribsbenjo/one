@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=16" />
+  <link rel="stylesheet" href="styles.css?v=17" />
 </head>
 
 <body>
@@ -38,6 +38,7 @@
           <li><a href="#projects">projects</a></li>
           <li><a href="#experience">experience</a></li>
           <li><a href="#education">education</a></li>
+          <li><a href="#awards">awards</a></li>
           <li><a href="#skills">skills</a></li>
           <li><a href="#contact">contact</a></li>
         </ul>
@@ -62,6 +63,7 @@
         <a href="#projects" class="btn">See my work ↓</a>
         <a href="#contact" class="btn btn-outline">Get in touch →</a>
       </div>
+      <a href="#awards" class="hero-award"><span>New</span> 1st place at the PMEV Consulting Case Competition →</a>
     </div>
     <div class="readout" aria-hidden="true">
       <span><span>step</span> <b data-step>000</b></span>
@@ -77,16 +79,20 @@
     <!-- Stats -->
     <div class="stats reveal" role="list">
       <div class="stat" role="listitem">
+        <div class="value"><span data-count="3">3</span><small>×</small></div>
+        <div class="label">first place: Evolve, PMEV, GEM Estimathon</div>
+      </div>
+      <div class="stat" role="listitem">
+        <div class="value"><span data-count="2">2</span><small>nd</small></div>
+        <div class="label">place at OTDK, the national research conference</div>
+      </div>
+      <div class="stat" role="listitem">
         <div class="value"><span data-count="5.0" data-decimals="1">5.0</span></div>
         <div class="label">GPA in my first semester at Corvinus</div>
       </div>
       <div class="stat" role="listitem">
         <div class="value"><span data-count="100">100</span><small>km</small></div>
         <div class="label">run in 4 days, incl. an untrained marathon</div>
-      </div>
-      <div class="stat" role="listitem">
-        <div class="value"><span data-count="15">15</span><small>th</small></div>
-        <div class="label">in the national geography competition (OKTV)</div>
       </div>
     </div>
 
@@ -328,18 +334,47 @@
       </ul>
     </section>
 
-    <!-- Achievements -->
-    <section id="achievements" class="reveal">
-      <div class="section-head">
+    <!-- Awards -->
+    <section id="awards">
+      <div class="section-head reveal">
         <span class="num">§ 05</span>
-        <h2>Achievements</h2>
+        <h2>Awards</h2>
+        <span class="aside">3 first places</span>
       </div>
-      <ul class="checklist">
+      <ol class="awards">
+        <li class="award gold reveal">
+          <span class="rank">1st</span>
+          <div class="what"><h3>Evolve 2026 Simulation Competition</h3><p>Team Fourtune</p></div>
+          <span class="year">2026</span>
+        </li>
+        <li class="award gold reveal">
+          <span class="rank">1st</span>
+          <div class="what"><h3>PMEV Consulting Case Competition</h3><p>Pécs · team Fourtune</p></div>
+          <span class="year">Oct 2026</span>
+        </li>
+        <li class="award gold reveal">
+          <span class="rank">1st</span>
+          <div class="what"><h3>GEM Estimathon</h3><p>Maths competition</p></div>
+          <span class="year">2025</span>
+        </li>
+        <li class="award reveal">
+          <span class="rank">2nd</span>
+          <div class="what"><h3>OTDK national research conference</h3><p>Geography section</p></div>
+          <a class="ext" href="sustainable-energy-research.pdf" target="_blank" rel="noopener">paper</a>
+          <span class="year">2025</span>
+        </li>
+        <li class="award reveal">
+          <span class="rank">15th</span>
+          <div class="what"><h3>OKTV Geography</h3><p>National academic competition</p></div>
+          <a class="ext" href="https://www.oktatas.hu/pub_bin/dload/kozoktatas/tanulmanyi_versenyek/oktv/oktv2024_2025_helyezettek/foldrajz.pdf" target="_blank" rel="noopener noreferrer">results</a>
+          <span class="year">2025</span>
+        </li>
+      </ol>
+      <h3 class="sub-head reveal">// other milestones</h3>
+      <ul class="checklist reveal">
         <li>Selected as a Teaching Assistant at the Department of Mathematics, Corvinus (2026)</li>
         <li>Admitted to EVK College for Advanced Studies (2026)</li>
         <li>5.0 GPA in my first university semester</li>
-        <li>15th place in the national geography competition (OKTV, 2025)</li>
-        <li>2nd place at OTDK, the national student research conference, with my sustainable energy research</li>
         <li>Ran 100 km in 4 days, including a marathon without training</li>
       </ul>
     </section>
@@ -433,8 +468,8 @@
     </div>
   </footer>
 
-  <script src="i18n.js?v=16"></script>
-  <script src="script.js?v=16"></script>
-  <script src="tokens.js?v=16"></script>
+  <script src="i18n.js?v=17"></script>
+  <script src="script.js?v=17"></script>
+  <script src="tokens.js?v=17"></script>
 </body>
 </html>
